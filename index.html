@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>INFORMATION TECHNOLOGY - SIR BHAVSINHJI POLYTECHNIC INSTITUTE</title>
+  <link rel="website icon" href="img/BPTI.jpg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- AOS Stylesheet -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      AOS.init({ duration: 1000, once: true });
+      lucide.createIcons();
+    });
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      AOS.init({ duration: 1000, once: true });
+    });
+  </script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    .typing {
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 2px solid #f7b733;
+      animation: typing 3s steps(18) 1s 1 normal both, blink 0.7s step-end infinite;
+    }
+
+    @keyframes blink {
+      from, to { border-color: transparent }
+      50% { border-color: #f7b733 }
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-up {
+      animation: fadeUp 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    .delay-1 { animation-delay: 0.3s; }
+    .delay-2 { animation-delay: 0.6s; }
+    .delay-3 { animation-delay: 0.9s; }
+    .delay-4 { animation-delay: 1.2s; }
+    .delay-5 { animation-delay: 1.5s; }
+    .delay-6 { animation-delay: 1.8s; }
+    .delay-7 { animation-delay: 2.1s; }
+  </style>
+</head>
+  <body class="font-sans antialiased text-gray-700 dark:bg-brandNavy dark:text-gray-100">
+    <!-- Top Info Section -->
+     <a href="index.html">
+       <div class="bg-white text-center py-4 shadow-sm border-b border-teal-300">
+         <div class="max-w-7xl mx-auto flex flex-col items-center justify-center px-4 sm:flex-row sm:justify-start sm:space-x-6">
+           <!-- Optional Logo -->
+           <img src="./img/BPTI.jpg" alt="Logo" class="w-14 h-14 rounded-full border border-green-500 fade-up" />
+   
+           <!-- Department & Institute Name -->
+           <div class="text-center sm:text-left">
+             <h1 class="text-xl sm:text-2xl font-bold text-green-800 tracking-wide uppercase fade-up">
+               Information Technology Department
+             </h1>
+             <p class="text-sm sm:text-base text-green-700 mt-1 font-medium fade-up">
+               Sir Bhavsinhji Polytechnic Institute, Bhavnagar
+             </p>
+           </div>
+         </div>
+       </div>
+     </a>
+
+    <!-- Main Navbar -->
+    <header class="bg-teal-100 shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+        <div class="flex items-center space-x-6">
+
+          <!-- Select Semester Dropdown -->
+    <!-- Select Semester Dropdown -->
+    <div class="relative group">
+      <button class="flex items-center gap-2 border border-green-600 text-green-800 px-4 py-2 rounded-md hover:bg-green-50">
+        Select Semester
+        <i class="fas fa-chevron-down text-green-600 text-sm"></i>
+      </button>
+      <ul class="absolute top-full left-0 hidden group-hover:block bg-white text-green-800 border w-40 rounded shadow-md z-50">
+        <li><a href="#" class="block px-4 py-2 hover:bg-green-50">First</a></li>
+        <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Second</a></li>
+        <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Third</a></li>
+        <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Fourth</a></li>
+        <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Fifth</a></li>
+        <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Sixth</a></li>
+      </ul>
+    </div>
+
+          <!-- Navigation Links -->
+          <nav class="hidden md:flex space-x-6 text-green-900 font-semibold">
+            <a href="#" class="hover:text-green-700">Home</a>
+
+            <!-- About Institute Dropdown -->
+            <div class="relative group">
+              <button class="flex items-center gap-1 hover:text-green-700">
+                About Institute
+                <i class="fas fa-chevron-down text-green-600 text-xs"></i>
+              </button>
+              <ul class="absolute top-full left-0 hidden group-hover:block bg-white text-green-800 border mt-0 rounded shadow-md w-56 z-50">
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Discover Institute</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Principal's Message</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Vision and Mission</a></li>
+              </ul>
+            </div>
+
+            <!-- About Department Dropdown -->
+            <div class="relative group">
+              <button class="flex items-center gap-1 hover:text-green-700">
+                About Department
+                <i class="fas fa-chevron-down text-green-600 text-xs"></i>
+              </button>
+              <ul class="absolute top-full left-0 hidden group-hover:block bg-white text-green-800 border mt-0 rounded shadow-md w-64 z-50">
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Discover Department</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">From HoD’s Desk</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Dept. Vision & Mission</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Dept. PEOs & PSOs</a></li>
+                <li><a href="faculty.html" class="block px-4 py-2 hover:bg-green-50">Faculty</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Laboratory</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Photo Gallery</a></li>
+              </ul>
+            </div>
+
+            <a href="anounce.html" class="hover:text-green-700">Announcement</a>
+            <a href="#" class="hover:text-green-700">Academics</a>
+            
+            <!-- Student Corner Dropdown -->
+            <div class="relative group">
+              <button class="flex items-center gap-1 hover:text-green-700">
+                Student Corner
+                <i class="fas fa-chevron-down text-green-600 text-xs"></i>
+              </button>
+              <ul class="absolute top-full left-0 hidden group-hover:block bg-white text-green-800 border mt-0 rounded shadow-md w-56 z-50">
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Academic Calendar</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Time Table</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Examination Section</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Online Fees Payment</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-green-50">Useful Links</a></li>
+              </ul>
+            </div>
+
+            <a href="#" class="hover:text-green-700">Departmental Activities</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+
+
+    <!-- ===== HERO ===== -->
+    <section class="bg-[#f0f8fc] overflow-x-hidden overflow-y-hidden relative">
+
+      <!-- Background Elements -->
+      <div class="absolute top-[-60px] right-[-60px] w-[400px] h-[400px] bg-pink-200 opacity-20 rounded-full blur-3xl z-0"></div>
+      <div class="absolute left-[-100px] bottom-[-100px] w-[300px] h-[300px] bg-purple-300 opacity-30 rounded-full blur-2xl z-0"></div>
+      <div class="absolute top-20 left-[48%] w-10 z-0">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M4 4c1.5 2 1.5 4 3 6s1.5 4 3 6 1.5 4 3 6" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="absolute top-[10%] left-[20%] w-2 h-2 bg-indigo-500 rounded-full opacity-40 animate-ping"></div>
+      <div class="absolute top-[60%] right-[10%] w-3 h-3 bg-yellow-400 rounded-full opacity-50 animate-ping"></div>
+
+      <!-- Hero Section -->
+      <section class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 py-5 flex flex-col-reverse lg:flex-row items-center gap-12">
+        
+        <!-- Text Column -->
+        <div class="flex-1 text-center lg:text-left space-y-6">
+          <span class="inline-block px-4 py-1 bg-orange-100 text-red-600 rounded-full text-sm font-semibold mb-3 fade-in">
+              🎓 Gujarat’s Trusted IT Department
+            </span>
+
+          <h1 class="text-5xl lg:text-6xl font-extrabold leading-tight space-y-2">
+            <div class="fade-up delay-2">Future-Ready IT</div>
+            <div class="fade-up delay-3">Education &</div>
+            <div class="text-transparent bg-gradient-to-r from-[#fc4a1a] to-[#f7b733] bg-clip-text typing">Career Building</div>
+          </h1>
+
+          <p class="text-gray-600 text-lg max-w-md mx-auto lg:mx-0 fade-up delay-4">
+            Learn with top-tier IT faculty and stay industry-ready. Achieve success with 92% placement in tech roles. Explore career-focused programs in Programming, Networking, AI & more.
+          </p>
+
+          <div class="flex justify-center lg:justify-start gap-4 fade-up delay-5">
+            <a href="#" class="px-6 py-3 bg-gradient-to-r from-purple-500 to-indigo-600 text-white rounded-full shadow hover:scale-105 transition">View Subjects</a>
+            <a href="#" class="px-6 py-3 bg-gradient-to-r from-yellow-400 to-orange-500 text-white rounded-full shadow hover:scale-105 transition">Admission</a>
+          </div>
+        </div>
+
+        <!-- Student & Cards -->
+        <div class="relative flex-1 fade-up delay-6">
+          <!-- Blurred Background Blobs -->
+          <div class="absolute -top-28 -right-28 w-[350px] h-[350px] bg-purple-300 opacity-20 blur-3xl rounded-full z-0"></div>
+          <div class="absolute -bottom-24 -left-24 w-[250px] h-[250px] bg-orange-200 opacity-30 blur-2xl rounded-full z-0"></div>
+
+          <!-- Dotted SVG BG -->
+          <svg class="absolute -top-10 left-0 w-40 h-40 z-0 opacity-10" viewBox="0 0 100 100">
+            <defs>
+              <pattern id="dots" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                <circle cx="1" cy="1" r="1" fill="#6366F1" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#dots)" />
+          </svg>
+
+          <!-- Student -->
+          <div class="relative z-10 w-fit mx-auto">
+            <img src="./img/Hero Man BG 5.png" class="w-[450px] h-auto rounded-xl shadow-xl" />
+          </div>
+
+          <!-- Card 1 (Top Left) -->
+          <div class="absolute top-[10%] left-[10%] w-48 p-4 bg-white shadow-xl rounded-2xl animate-float z-10">
+            <h3 class="font-bold text-sm text-gray-700">Expret IT Faculty</h3>
+            <p class="text-xs text-gray-400">Certified & experienced</p>
+          </div>
+
+          <!-- Card 2 (Top Right) -->
+          <div class="absolute top-[5%] right-[5%] w-44 p-3 bg-white shadow-xl rounded-2xl animate-float delay-2 z-10">
+            <h3 class="font-bold text-sm text-gray-700">92% Placement Rate</h3>
+            <div class="text-green-500 text-xs mt-1">↑ 2024 Record</div>
+          </div>
+
+          <!-- Card 3 (Bottom Left) -->
+          <div class="absolute bottom-[5%] left-[3%] w-48 p-3 bg-white shadow-xl rounded-2xl animate-float delay-3 z-10">
+            <h3 class="font-bold text-sm text-gray-700">Student Success</h3>
+            <p class="text-xs text-gray-400">Stories from our alumni</p>
+          </div>
+
+          <!-- Card 4 (Bottom Right) -->
+          <div class="absolute bottom-[10%] right-[5%] w-48 p-3 bg-white shadow-xl rounded-2xl animate-float delay-4 z-10">
+            <h3 class="font-bold text-sm text-gray-700">Core IT subjects</h3>
+            <p class="text-xs text-gray-400">AI, PYTHON, JAVA</p>
+          </div>
+        </div>
+    </section>
+
+    <!-- ===== MODERN STATS SECTION ===== -->
+    <section id="stats" class="relative py-28 overflow-hidden bg-gradient-to-b from-white to-gray-50 dark:from-brandNavy dark:to-brandNavy/90">
+      
+      <!-- Abstract background elements -->
+      <div class="absolute inset-0 overflow-hidden -z-10">
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-purple-400/10 blur-3xl animate-pulse"></div>
+        <div class="absolute bottom-1/3 right-1/4 w-80 h-80 rounded-full bg-pink-400/10 blur-3xl animate-pulse delay-1000"></div>
+        <div class="absolute top-1/3 right-1/3 w-64 h-64 rounded-full bg-blue-400/10 blur-2xl animate-pulse delay-500"></div>
+        
+        <!-- SVG dot grid -->
+        <svg class="absolute top-0 left-0 w-full h-full opacity-10" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="2" fill="#cbd5e1" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+      </div>
+
+      <!-- Grid container -->
+      <div class="max-w-7xl mx-auto px-6 sm:px-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
+
+        <!-- === CARD 1 === -->
+        <div class="group perspective-1000" data-aos="fade-right">
+          <div class="relative h-full transform-style-preserve-3d transition-all duration-700 group-hover:rotate-y-10">
+            <div class="backdrop-blur-xl bg-white/80 dark:bg-brandNavy/80 rounded-2xl p-8 shadow-lg border border-white/30 dark:border-brandNavy/30 overflow-hidden">
+              <div class="absolute -top-10 -right-10 w-32 h-32 rounded-full bg-pink-400/20 blur-xl"></div>
+              <div class="relative z-10 flex flex-col items-center gap-6">
+                <div class="w-20 h-20 rounded-xl bg-white dark:bg-brandNavy shadow-md flex items-center justify-center rotate-45 overflow-hidden">
+                  <div class="-rotate-45">
+                    <svg class="w-8 h-8 text-pink-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <path d="M4 19h16M4 15h16M4 11h16M4 7h16M4 3h16" />
+                    </svg>
+                  </div>
+                </div>
+                <h3 class="text-5xl font-extrabold bg-gradient-to-r from-pink-500 to-fuchsia-600 bg-clip-text text-transparent">
+                  <span class="counter" data-target="10" data-suffix="K+">0</span>
+                </h3>
+                <p class="text-lg font-medium text-gray-600 dark:text-gray-300">Diploma Courses</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- === CARD 2 === -->
+        <div class="group perspective-1000" data-aos="fade-up">
+          <div class="relative h-full transform-style-preserve-3d transition-all duration-700 group-hover:rotate-x-10">
+            <div class="backdrop-blur-xl bg-white/80 dark:bg-brandNavy/80 rounded-2xl p-8 shadow-lg border border-white/30 dark:border-brandNavy/30 overflow-hidden">
+              <div class="absolute -bottom-10 -left-10 w-32 h-32 rounded-full bg-purple-400/20 blur-xl"></div>
+              <div class="relative z-10 flex flex-col items-center gap-6">
+                <div class="w-20 h-20 rounded-xl bg-white dark:bg-brandNavy shadow-md flex items-center justify-center">
+                  <svg class="w-8 h-8 text-purple-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M16 14a4 4 0 0 1 4 4v2M4 20v-2a4 4 0 0 1 4-4m8-4a4 4 0 1 0-8 0 4 4 0 0 0 8 0z" />
+                  </svg>
+                </div>
+                <h3 class="text-5xl font-extrabold bg-gradient-to-r from-purple-600 to-indigo-500 bg-clip-text text-transparent">
+                  <span class="counter" data-target="186" data-suffix="+">0</span>
+                </h3>
+                <p class="text-lg font-medium text-gray-600 dark:text-gray-300">Expert Tutors</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- === CARD 3 === -->
+        <div class="group" data-aos="zoom-in">
+          <div class="relative h-full transition-transform duration-500 group-hover:-translate-y-2">
+            <div class="absolute inset-0 rounded-2xl bg-gradient-to-tr from-pink-500 to-fuchsia-600 p-0.5 -z-10"></div>
+            <div class="backdrop-blur-xl bg-white/80 dark:bg-brandNavy/80 rounded-2xl p-8 shadow-lg border border-white/30 dark:border-brandNavy/30 h-full">
+              <div class="flex flex-col items-center gap-6">
+                <div class="w-20 h-20 rounded-full bg-gradient-to-tr from-pink-500 to-fuchsia-600 shadow-lg flex items-center justify-center">
+                  <svg class="w-8 h-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 12l2 2 4-4M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20z" />
+                  </svg>
+                </div>
+                <h3 class="text-5xl font-extrabold text-gray-800 dark:text-white">
+                  <span class="counter" data-target="5" data-suffix="K+">0</span>
+                </h3>
+                <p class="text-lg font-medium text-gray-600 dark:text-gray-300">Certified Courses</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- === CARD 4 === -->
+        <div class="group" data-aos="fade-left">
+          <div class="relative h-full transition-all duration-500 group-hover:scale-[1.03]">
+            <div class="absolute inset-0 rounded-2xl bg-blue-400/20 blur-md group-hover:blur-lg transition-all duration-500 -z-10"></div>
+            <div class="backdrop-blur-xl bg-white/80 dark:bg-brandNavy/80 rounded-2xl p-8 shadow-lg border border-white/30 dark:border-brandNavy/30 h-full">
+              <div class="flex flex-col items-center gap-6">
+                <div class="w-20 h-20 rounded-full bg-blue-100 dark:bg-blue-900/50 shadow-md flex items-center justify-center animate-float">
+                  <svg class="w-8 h-8 text-blue-600 dark:text-blue-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2L20 6l-8 4-8-4 8-4zM12 22V10" />
+                  </svg>
+                </div>
+                <h3 class="text-5xl font-extrabold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
+                  <span class="counter" data-target="55" data-suffix="K+">0</span>
+                </h3>
+                <p class="text-lg font-medium text-gray-600 dark:text-gray-300">Students</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <style>
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+      .perspective-1000 {
+        perspective: 1000px;
+      }
+      .transform-style-preserve-3d {
+        transform-style: preserve-3d;
+      }
+    </style>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const cards = document.querySelectorAll('.course-card');
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('animate-card-' + (index + 1));
+            }
+          });
+        }, { threshold: 0.4 });
+
+        cards.forEach(card => observer.observe(card));
+      });
+    </script>
+
+
+<!-- ===== MODERN COURSES SECTION ===== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    
+    .course-title {
+      font-family: 'Playfair Display', serif;
+    }
+    
+    @keyframes glow {
+      0%, 100% { filter: drop-shadow(0 0 5px currentColor); }
+      50% { filter: drop-shadow(0 0 15px currentColor); }
+    }
+    
+    .glow-icon {
+      animation: glow 8s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+    
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.8; }
+      50% { opacity: 1; box-shadow: 0 0 20px currentColor; }
+    }
+    
+    .pulse-glow {
+      animation: pulse-glow 7s ease infinite;
+    }
+    
+    .card-1 { background: linear-gradient(145deg, #ffffff 0%, #f0f4ff 100%); }
+    .card-2 { background: linear-gradient(145deg, #fff9f0 0%, #fff0f5 100%); }
+    .card-3 { background: linear-gradient(145deg, #f0fff5 0%, #f0f8ff 100%); }
+    
+    .decorative-circle {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.1;
+      z-index: 0;
+    }
+    
+    .course-badge {
+      position: absolute;
+      top: -10px;
+      right: 30px;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      z-index: 2;
+    }
+    
+    .price-tag {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    
+    .price-tag::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, transparent 25%, rgba(255,255,255,0.3) 50%, transparent 75%);
+      background-size: 200% 200%;
+      animation: shine 3s infinite;
+    }
+    
+    @keyframes shine {
+      0% { background-position: 100% 100%; }
+      100% { background-position: 0 0; }
+    }
+    @keyframes dropInCard {
+  0% {
+    transform: translateX(-300px) translateY(50px) scale(0.9);
+    opacity: 0;
+  }
+  60% {
+    transform: translateX(20px) translateY(-10px) scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(0) translateY(0) scale(1);
+  }
+}
+.card-animated-entry {
+  animation: dropInCard 4s ease-out forwards;
+}
+@keyframes from-left {
+  0% { transform: translateX(-300px) scale(0.9); opacity: 0; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+@keyframes from-bottom {
+  0% { transform: translateY(200px) scale(0.9); opacity: 0; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes from-right {
+  0% { transform: translateX(300px) scale(0.9); opacity: 0; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+.animate-card-1 {
+  animation: from-left 1s ease-out forwards;
+}
+.animate-card-2 {
+  animation: from-bottom 1s ease-out forwards;
+}
+.animate-card-3 {
+  animation: from-right 1s ease-out forwards;
+}
+
+
+  </style>
+</head>
+<body class="bg-gray-50">
+
+<!-- Featured Courses Section -->
+
+<script>
+  lucide.createIcons();
+</script>
+
+<section class="relative py-24 px-6 md:px-12 lg:px-28 bg-gradient-to-tr from-white via-slate-50 to-gray-100">
+  <div class="max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-16 relative z-10">
+    
+    <!-- Left Content -->
+    <div class="w-full lg:w-1/2" data-aos="fade-right">
+      <span class="inline-block px-4 py-1 bg-red-100 text-red-600 rounded-full text-sm font-semibold mb-3 fade-in">
+          What’s New
+        </span>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+         Build <span class="text-indigo-600">IT skills</span> to boost your <span class="text-rose-500">career</span>
+      </h1>
+      <p class="text-gray-600 mb-10"></p>
+
+      <!-- Feature Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Box 1 -->
+        <div class="flex items-center gap-4 p-4 rounded-2xl border shadow-sm blur-icon-bg" data-aos="fade-up" data-aos-delay="50">
+          <img src="https://cdn-icons-png.flaticon.com/512/2436/2436731.png" class="w-10 h-10" alt="">
+          <p class="text-sm font-medium text-gray-700">Modern curriculum with industry tools</p>
+        </div>
+        <!-- Box 2 -->
+        <div class="flex items-center gap-4 p-4 rounded-2xl border shadow-sm blur-icon-bg" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://cdn-icons-png.flaticon.com/512/4951/4951311.png" class="w-10 h-10" alt="">
+          <p class="text-sm font-medium text-gray-700">Cloud innovation for future readiness</p>
+        </div>
+        <!-- Box 3 -->
+        <div class="flex items-center gap-4 p-4 rounded-2xl border shadow-sm blur-icon-bg" data-aos="fade-up" data-aos-delay="150">
+          <img src="https://cdn-icons-png.flaticon.com/512/857/857681.png" class="w-10 h-10" alt="">
+          <p class="text-sm font-medium text-gray-700">Certifications in top tech stacks</p>
+        </div>
+        <!-- Box 4 -->
+        <div class="flex items-center gap-4 p-4 rounded-2xl border shadow-sm blur-icon-bg" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://cdn-icons-png.flaticon.com/512/1043/1043407.png" class="w-10 h-10" alt="">
+          <p class="text-sm font-medium text-gray-700">Hands-on coding & real projects</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="w-full lg:w-1/2 relative flex justify-center" data-aos="fade-left">
+      <img src="./img/Hero Man BG.png" class="w-[360px] max-w-full z-10 relative" alt="Student">
+      <!-- Floating Icons -->
+      <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" class="w-12 absolute top-0 left-1/4 animate-float" alt="">
+      <img src="https://cdn-icons-png.flaticon.com/512/906/906175.png" class="w-12 absolute bottom-6 right-1/3 animate-float" alt="">
+      <img src="https://cdn-icons-png.flaticon.com/512/3534/3534139.png" class="w-12 absolute top-20 right-12 animate-float" alt="">
+      <img src="https://cdn-icons-png.flaticon.com/512/4221/4221763.png" class="w-12 absolute bottom-10 left-10 animate-float" alt="">
+    </div>
+  </div>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+   .heading-fancy {
+  font-family: 'Playfair Display', serif;
+}
+
+    .blur-icon-bg {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(14px);
+    }
+  </style>
+</section>
+
+<!-- Animation Scripts -->
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+
+ <!-- Partners Section -->
+<!-- Trusted By Section -->
+<section class="relative bg-gradient-to-br from-green-50 via-teal-50 to-green-100 py-20 overflow-hidden">
+  <div class="text-center mb-12">
+    <span class="inline-block px-4 py-1 bg-green-100 text-green-600 rounded-full text-sm font-semibold mb-3">TRUSTED BY</span>
+    <h2 class="text-4xl font-bold text-gray-800">Our Valued Partners</h2>
+    <p class="text-lg text-gray-600 mt-2">Recognized by top global education & tech brands</p>
+  </div>
+
+  <!-- Elevator container -->
+  <div class="relative h-44 overflow-hidden">
+    <div class="elevator-track space-y-10">
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 place-items-center">
+        <img src="./img/partners/coursera.png" class="h-14 object-contain" />
+        <img src="./img/partners/udemy.webp" class="h-14 object-contain" />
+        <img src="./img/partners/edx.png" class="h-14 object-contain" />
+        <img src="./img/partners/open.png" class="h-14 object-contain" />
+        <img src="./img/partners/google.png" class="h-14 object-contain" />
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 place-items-center">
+        <img src="./img/partners/microsoft.png" class="h-14 object-contain" />
+        <img src="./img/partners/ibm.png" class="h-14 object-contain" />
+        <img src="./img/partners/nvidia.png" class="h-14 object-contain" />
+        <img src="./img/partners/linkedin.png" class="h-14 object-contain" />
+        <img src="./img/partners/simplilearn.png" class="h-14 object-contain" />
+      </div>
+      <!-- Clone both rows for infinite loop -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 place-items-center">
+        <img src="./img/partners/coursera.png" class="h-14 object-contain" />
+        <img src="./img/partners/udemy.webp" class="h-14 object-contain" />
+        <img src="./img/partners/edx.png" class="h-14 object-contain" />
+        <img src="./img/partners/open.png" class="h-14 object-contain" />
+        <img src="./img/partners/google.png" class="h-14 object-contain" />
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 place-items-center">
+        <img src="./img/partners/microsoft.png" class="h-14 object-contain" />
+        <img src="./img/partners/ibm.png" class="h-14 object-contain" />
+        <img src="./img/partners/nvidia.png" class="h-14 object-contain" />
+        <img src="./img/partners/linkedin.png" class="h-14 object-contain" />
+        <img src="./img/partners/simplilearn.png" class="h-14 object-contain" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Styles -->
+<style>
+@keyframes scrollUp {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+.elevator-track {
+  animation: scrollUp 15s linear infinite;
+}
+</style>
+
+<style>
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  animation: slideInLeft 0.8s ease forwards;
+}
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(30px);
+  animation: slideInRight 0.8s ease forwards;
+}
+.slide-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideInUp 0.8s ease forwards;
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+.delay-800 { animation-delay: 0.8s; }
+.delay-900 { animation-delay: 0.9s; }
+.delay-\[1000ms\] { animation-delay: 1s; }
+.delay-\[1100ms\] { animation-delay: 1.1s; }
+.delay-\[1200ms\] { animation-delay: 1.2s; }
+.delay-\[1300ms\] { animation-delay: 1.3s; }
+.delay-\[1400ms\] { animation-delay: 1.4s; }
+.delay-\[1500ms\] { animation-delay: 1.5s; }
+.delay-\[1600ms\] { animation-delay: 1.6s; }
+.delay-\[1700ms\] { animation-delay: 1.7s; }
+.delay-\[1800ms\] { animation-delay: 1.8s; }
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInLeft {
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+
+
+  <section class="py-24 bg-gradient-to-br from-white text-black relative z-10">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <span class="inline-block px-4 py-1 bg-green-100 text-green-600 rounded-full text-sm font-semibold mb-3 fade-in">
+          Testimonials
+        </span>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+        Trusted <span class="text-indigo-600">By Our</span> Thousands of<span class="text-rose-500"> Students</span>
+      </h1>
+      <p class="mt-4 text-gray-400 text-lg max-w-2xl mx-auto">What professionals say about our platform</p>
+    </div>
+
+    <!-- Testimonial Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      
+      <!-- Card 1 -->
+      <div class="testimonial-card opacity-0 -translate-x-10 transition-all duration-700 delay-[0ms]">
+        <div class="bg-gradient-to-tr from-indigo-900 via-purple-800 to-fuchsia-700 h-28 w-full -mb-14 relative z-0 rounded-b-[100px]"></div>
+        <div class="flex justify-center -mt-16 z-10 relative">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Freddie" class="w-28 h-28 object-cover rounded-full border-4 border-white shadow-lg">
+        </div>
+        <div class="text-center p-6">
+          <p class="text-xs uppercase text-gray-300 font-semibold tracking-wide mb-2">Testimonial</p>
+          <div class="flex justify-center mb-3">
+            <div class="flex gap-1 text-yellow-400">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+          <h4 class="text-lg font-semibold">Dhruv Patel</h4>
+          <p class="text-sm text-red-400 mb-4">Diploma in Information Technology, Batch 2022</p>
+          <p class="text-sm text-black-200 italic">“Joining BPIT was the turning point in my career. The practical labs, industry-aligned curriculum, and career guidance helped me land a core job right after graduation. Highly recommended for anyone serious about technical education.”</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="testimonial-card opacity-0 translate-y-10 transition-all duration-700 delay-[150ms]">
+        <div class="bg-gradient-to-tr from-blue-900 via-cyan-800 to-teal-700 h-28 w-full -mb-14 relative z-0 rounded-b-[100px]"></div>
+        <div class="flex justify-center -mt-16 z-10 relative">
+          <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Cameron" class="w-28 h-28 object-cover rounded-full border-4 border-white shadow-lg">
+        </div>
+        <div class="text-center p-6">
+          <p class="text-xs uppercase text-gray-300 font-semibold tracking-wide mb-2">Testimonial</p>
+          <div class="flex justify-center mb-3">
+            <div class="flex gap-1 text-yellow-400">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+          <h4 class="text-lg font-semibold">Dev Parmar</h4>
+          <p class="text-sm text-red-400 mb-4">Diploma in Civil Engineering, Batch 2020</p>
+          <p class="text-sm text-black-200 italic">“As a parent, I truly appreciate the dedication BPIT faculty shows towards students’ overall development. The mentorship, safety, and results are impressive. I saw a real transformation in my daughter’s confidence and skills.”</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="testimonial-card opacity-0 translate-x-10 transition-all duration-700 delay-[300ms]">
+        <div class="bg-gradient-to-tr from-gray-900 via-gray-800 to-gray-700 h-28 w-full -mb-14 relative z-0 rounded-b-[100px]"></div>
+        <div class="flex justify-center -mt-16 z-10 relative">
+          <img src="https://randomuser.me/api/portraits/men/90.jpg" alt="Garry" class="w-28 h-28 object-cover rounded-full border-4 border-white shadow-lg">
+        </div>
+        <div class="text-center p-6">
+          <p class="text-xs uppercase text-gray-300 font-semibold tracking-wide mb-2">Testimonial</p>
+          <div class="flex justify-center mb-3">
+            <div class="flex gap-1 text-yellow-400">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+          <h4 class="text-lg font-semibold">Jadeja Mahesh</h4>
+          <p class="text-sm text-red-400 mb-4">Diploma in Electrical Engineering, Batch 2022</p>
+          <p class="text-sm text-black-200 italic">“We regularly recruit from BPIT because their students come job-ready. The technical exposure and soft skills BPIT instills in its graduates are a perfect fit for our industry needs.”</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".testimonial-card");
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove("opacity-0", "translate-x-10", "-translate-x-10", "translate-y-10");
+        entry.target.classList.add("opacity-100", "translate-y-0", "translate-x-0");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  cards.forEach(card => observer.observe(card));
+});
+</script>
+
+<!-- Font Awesome for star icons -->
+<script src="https://kit.fontawesome.com/yourFontAwesomeKit.js" crossorigin="anonymous"></script>
+
+
+<section class="py-24 bg-gradient-to-b from-purple-50 to-white" id="bpti-instructors">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <span class="inline-block px-4 py-1 bg-green-100 text-green-600 rounded-full text-sm font-semibold mb-3 fade-in">
+          Our Team
+        </span>
+    <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+        Meet <span class="text-indigo-600">Your</span> BPTI <span class="text-rose-500">Instructors</span>
+      </h1>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-12">Learn from the best minds in engineering, business, and technology who bring years of real-world experience into every session.</p>
+
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Instructor 1 -->
+      <div class="instructor-card bg-white rounded-3xl shadow-xl p-6 relative opacity-0 scale-90 translate-y-10 transition-all duration-700 group hover:scale-[1.02] hover:shadow-[0_10px_40px_rgba(0,0,0,0.15)] hover:border-indigo-300 border border-transparent">
+
+        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden shadow-md mb-4 border-4 border-purple-100">
+          <img src="./img/Screenshot 2025-07-10 152438.png" alt="Instructor" class="w-full h-full object-cover">
+        </div>
+        <h3 class="text-xl font-bold text-gray-800 group-hover:text-purple-700 transition">Prof. Vishal Patel</h3>
+        <p class="text-sm text-purple-600 mt-1 font-semibold">Senior Lecturer, Computer Engineering</p>
+        <p class="text-sm text-gray-500 mt-1">Experience: 12+ Years in AI & Software Development</p>
+        <div class="mt-4 text-sm text-gray-600">Specializes in full-stack development, machine learning, and mentoring startup teams.</div>
+      </div>
+
+      <!-- Instructor 2 -->
+      <div class="instructor-card bg-white rounded-3xl shadow-xl p-6 relative opacity-0 scale-90 translate-y-10 transition-all duration-700 group hover:scale-[1.02] hover:shadow-[0_10px_40px_rgba(0,0,0,0.15)] hover:border-indigo-300 border border-transparent">
+        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden shadow-md mb-4 border-4 border-yellow-100">
+          <img src="./img/Screenshot 2025-07-10 152438.png" alt="Instructor" class="w-full h-full object-cover">
+        </div>
+        <h3 class="text-xl font-bold text-gray-800 group-hover:text-yellow-600 transition">Prof. Akshay Khanna</h3>
+        <p class="text-sm text-yellow-600 mt-1 font-semibold">Head of Department, Business Studies</p>
+        <p class="text-sm text-gray-500 mt-1">Experience: 18+ Years in Strategic Management</p>
+        <div class="mt-4 text-sm text-gray-600">Expert in leadership training, business innovation, and organizational strategy.</div>
+      </div>
+
+      <!-- Instructor 3 -->
+      <div class="instructor-card bg-white rounded-3xl shadow-xl p-6 relative opacity-0 scale-90 translate-y-10 transition-all duration-700 group hover:scale-[1.02] hover:shadow-[0_10px_40px_rgba(0,0,0,0.15)] hover:border-indigo-300 border border-transparent">
+        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden shadow-md mb-4 border-4 border-emerald-100">
+          <img src="./img/Screenshot 2025-07-10 152438.png" alt="Instructor" class="w-full h-full object-cover">
+        </div>
+        <h3 class="text-xl font-bold text-gray-800 group-hover:text-emerald-600 transition">Mr. Rajiv Sharma</h3>
+        <p class="text-sm text-emerald-600 mt-1 font-semibold">Industry Mentor, Data Science</p>
+        <p class="text-sm text-gray-500 mt-1">Experience: 10+ Years with Fortune 500 Companies</p>
+        <div class="mt-4 text-sm text-gray-600">Focuses on big data, analytics, and transforming students into job-ready professionals.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".instructor-card");
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((entry, index) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.remove("opacity-0", "translate-y-10", "scale-90");
+          entry.target.classList.add("opacity-100", "translate-y-0", "scale-100");
+        }, index * 150); // Stagger delay
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  cards.forEach(card => observer.observe(card));
+});
+</script>
+
+<footer class="relative bg-[#0B3C38] text-white pt-12 pb-6 overflow-hidden">
+  <!-- Background Triangle Lines -->
+  <div class="absolute inset-0 z-0 pointer-events-none">
+    <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#ffffff11" />
+          <stop offset="100%" stop-color="#ffffff05" />
+        </linearGradient>
+      </defs>
+      <path d="M0,100 L50,0 L100,100" stroke="url(#lineGradient)" stroke-width="0.5" fill="none" />
+      <path d="M25,100 L60,0" stroke="url(#lineGradient)" stroke-width="0.4" fill="none" />
+      <path d="M10,100 L70,0" stroke="url(#lineGradient)" stroke-width="0.4" fill="none" />
+    </svg>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+    <!-- Logo + Tagline -->
+    <div>
+      <div class="flex items-center gap-2">
+        <img src="./img/BPTI.jpg" alt="Logo" class="h-6">
+        <span class="font-semibold text-xl">INFORMATION TECHNOLOGY</span>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed text-gray-300">
+        Empowering students with industry-ready IT skills and modern tools to build future-ready professionals.
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex space-x-4 mt-6 text-white text-lg">
+        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-x"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-instagram"></i></a>
+        <a href="#" title="LinkedIn"><i class="fab fa-facebook"></i></a>
+      </div>
+
+      <!-- Back to Top -->
+      <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        class="mt-6 px-4 py-2 border border-white hover:bg-white hover:text-black transition rounded flex items-center gap-2">
+        <i class="ri-arrow-up-line"></i> BACK TO TOP
+      </button>
+    </div>
+
+    <!-- Site Map -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">Site Map</h3>
+      <ul class="space-y-2 text-sm text-gray-300">
+        <li class="flex items-center gap-2"><i class="ri-home-3-line text-white"></i> <a href="index.html">Homepage</a></li>
+        <li class="flex items-center gap-2"><i class="ri-notification-2-line text-white"></i> <a href="anounce.html">Announcement</a></li>
+        <li class="flex items-center gap-2"><i class="ri-building-line text-white"></i> <a href="#">About Department</a></li>
+        <li class="flex items-center gap-2"><i class="ri-newspaper-line text-white"></i> <a href="#">Academics</a></li>
+        <li class="flex items-center gap-2"><i class="ri-briefcase-line text-white"></i> <a href="#">Student Corner</a></li>
+        <li class="flex items-center gap-2"><i class="ri-contacts-book-line text-white"></i> <a href="#">Departmental Activities</a></li>
+        <li class="flex items-center gap-2"><i class="ri-key-line text-white"></i> <a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+
+    <!-- Legal -->
+    <div>
+      <h3 class="text-lg font-semibold mb-4">Legal</h3>
+      <ul class="space-y-2 text-sm text-gray-300">
+        <li class="flex items-center gap-2"><i class="ri-lock-line text-white"></i> <a href="#">Privacy Policy</a></li>
+        <li class="flex items-center gap-2"><i class="ri-file-list-2-line text-white"></i> <a href="terms.html">Terms of Services</a></li>
+        <li class="flex items-center gap-2"><i class="ri-user-3-line text-white"></i> <a href="#">Student Guidelines</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="relative z-10 bg-[#D8953A] text-center text-xs text-black font-medium py-2 mt-10">
+    Copyright © 2025 Department of Information Technology, SIR BPTI. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- ICONS -->
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+
+
+
+
+<script>
+  // Enhanced counter animation with easing
+  document.querySelectorAll(".counter").forEach(counter => {
+    const update = () => {
+      const target = +counter.dataset.target;
+      const suffix = counter.dataset.suffix || "";
+      const current = +counter.innerText.replace(/[^0-9]/g, '');
+      const increment = Math.ceil(target / (50 + Math.random() * 20)); // Randomize speed slightly
+      
+      if (current < target) {
+        // Ease-out function
+        const progress = current / target;
+        const ease = 1 - Math.pow(1 - progress, 3);
+        const nextValue = Math.ceil(target * ease);
+        
+        counter.innerText = nextValue + suffix;
+        setTimeout(update, 20);
+      } else {
+        counter.innerText = target + suffix;
+      }
+    };
+    
+    // Intersection Observer to trigger animation when in view
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          update();
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    
+    observer.observe(counter);
+  });
+</script>
+
+<style>
+  /* Custom animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  .animate-float { animation: float 3s ease-in-out infinite; }
+  
+  .perspective-1000 { perspective: 1000px; }
+  .transform-style-preserve-3d { transform-style: preserve-3d; }
+  .rotate-y-10 { transform: rotateY(10deg); }
+  .rotate-x-10 { transform: rotateX(10deg); }
+</style>
+
+    <!-- ===== Utility classes extracted ===== -->
+    <style>
+      .btn-primary {
+        @apply relative px-6 py-2 rounded-full font-semibold text-white bg-brandPink hover:bg-brandPink/90 shadow-md transition;
+      }
+      .btn-secondary {
+        @apply px-6 py-2 rounded-full bg-white/60 backdrop-blur font-semibold text-brandNavy dark:text-white shadow-sm hover:shadow-md transition;
+      }
+      .link-nav {
+        @apply relative text-brandNavy dark:text-gray-200 after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-0 after:bg-brandPink after:transition-transform hover:after:w-full;
+      }
+      .nav-mobile {
+        @apply text-brandNavy dark:text-gray-50 hover:text-brandPink dark:hover:text-brandPink transition;
+      }
+      .nav-mobile-active {
+        @apply text-brandPink;
+      }
+      .stat-card {
+        @apply flex items-center gap-4 p-6 bg-white dark:bg-brandNavy/70 rounded-2xl border border-gray-100 dark:border-brandNavy/40 shadow-sm hover:shadow-lg transition transform hover:-translate-y-1;
+      }
+      .icon-holder {
+        @apply flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center;
+      }
+      .icon-stroke {
+        @apply w-7 h-7 stroke-1.5;
+      }
+      .stat-number {
+        @apply text-xl font-extrabold text-brandNavy dark:text-white;
+      }
+      .stat-label {
+        @apply text-sm text-brandNavy/70 dark:text-gray-300 mt-1;
+      }
+    </style>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+      // Mobile nav toggle
+      const navToggle = document.getElementById('nav-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      navToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        document.body.classList.toggle('overflow-hidden', !mobileMenu.classList.contains('hidden'));
+      });
+
+      // Dark mode toggle
+      const themeToggle = document.getElementById('themeToggle');
+      const sunIcon = document.getElementById('sunIcon');
+      const moonIcon = document.getElementById('moonIcon');
+      const userPref = localStorage.getItem('theme');
+      if (userPref === 'dark' || (!userPref && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+        sunIcon.classList.remove('hidden');
+        moonIcon.classList.add('hidden');
+      }
+      themeToggle.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        const isDark = document.documentElement.classList.contains('dark');
+        sunIcon.classList.toggle('hidden', !isDark);
+        moonIcon.classList.toggle('hidden', isDark);
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      });
+
+      // Counter animation when visible
+      function animateCounter(el) {
+        const target = +el.dataset.target;
+        const suffix = el.dataset.suffix || '';
+        const duration = 1600;
+        const frameDuration = 1000 / 60;
+        const totalFrames = Math.round(duration / frameDuration);
+        let frame = 0;
+        const counter = setInterval(() => {
+          frame++;
+          const progress = Math.min(frame / totalFrames, 1);
+          const current = Math.round(target * progress);
+          el.textContent = current + suffix;
+          if (progress === 1) clearInterval(counter);
+        }, frameDuration);
+      }
+      const counters = document.querySelectorAll('.counter');
+      const io = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+              entry.target.classList.add('counted');
+              animateCounter(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.6 }
+      );
+      counters.forEach((el) => io.observe(el));
+    </script>
+    <!-- AOS Script -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+  });
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const counters = document.querySelectorAll(".counter");
+
+  counters.forEach(counter => {
+    const target = parseInt(counter.dataset.target);
+    const suffix = counter.dataset.suffix || "";
+    let started = false;
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !started) {
+          started = true;
+          let current = 0;
+          const step = Math.max(1, Math.ceil(target / 100)); // speed boost
+          
+          const interval = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              counter.innerText = target + suffix;
+              clearInterval(interval);
+            } else {
+              counter.innerText = current + suffix;
+            }
+          }, 15);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    observer.observe(counter);
+  });
+});
+</script>
+
+
+
+  </body>
+</html>
